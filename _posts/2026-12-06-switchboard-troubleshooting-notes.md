@@ -6,9 +6,6 @@ date: 2026-12-06 00:00:00 +0800
 categories: [电气, 现场笔记]
 tags: [配电柜, 故障排查, 电气维修, PLC, 变频器]
 mermaid: true
-image:
-  path: /assets/img/posts/switchboard-troubleshooting-notes.svg
-  alt: 配电柜故障排查现场笔记流程图
 ---
 
 配电柜故障排查的关键，是先确定异常发生在哪个边界，再用图纸、报警记录和现场信息逐层验证。不要一上来就拆线或替换元件：保留故障现场、确认安全条件、找到根因，才能避免复发。
@@ -16,8 +13,8 @@ image:
 > **安全边界：** 本文是个人学习与现场记录，不是作业许可或带电操作指导。开柜、测量、拆接线、绝缘测试、保护复位和恢复送电，必须由具备相应能力并获授权的人员，依适用法规、现场能源隔离程序和设备制造商要求执行。不得短接安全联锁或绕过保护；出现烟雾、火花、焦糊味、异常发热等情况，先远离并按现场应急流程报告。
 {: .prompt-danger }
 
-![工业控制面板实物照片](https://upload.wikimedia.org/wikipedia/commons/b/b9/Control_panel_with_electrical_components_and_buttons.jpg){: .w-100 .rounded-3 }
-*图：工业控制面板示意。作者 Shixart1985，Wikimedia Commons，采用 [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)；[原图页面](https://commons.wikimedia.org/wiki/File:Control_panel_with_electrical_components_and_buttons.jpg)。配图用于识别设备布局，不代表操作步骤。*
+![配电柜功能区域原创示意图](https://lclhd.github.io/assets/img/posts/switchboard-cabinet-overview.svg){: .w-100 .rounded-3 }
+*原创示意图：电源分配、主回路、控制回路、自动化与驱动区域。此图用于理解系统边界，不对应特定柜型。*
 
 ## 一、排查框架：先定边界，再查链路
 
@@ -56,6 +53,8 @@ flowchart TD
 ```
 
 流程图的隔离、检测、维修和复核节点均指由授权人员按程序完成。现场观察和信息整理可以帮助缩小范围，但不能替代安全作业条件。
+
+![配电柜故障排查现场笔记流程图](https://lclhd.github.io/assets/img/posts/switchboard-troubleshooting-notes.svg){: .w-100 .rounded-3 }
 
 ## 三、先还原故障发生时的状态
 
